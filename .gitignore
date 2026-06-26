@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv/
+venv/
+.Python
+.Python-version
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Model artifacts / heavy data
+backend/data/
+*.ckpt
+*.bin
+*.safetensors
+
+# Node/Next
+node_modules/
+.next/
+out/
+*.log
+.DS_Store
+coverage/
+
+# Runtime artifacts
+/tmp/
